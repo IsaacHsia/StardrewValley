@@ -40,6 +40,7 @@ description: Content-oriented catalog of the knowledge wiki
 | [[tech-a-stock-ta/trading-philosophy\|交易之道 — 强趋势股系统与性格适配]] | 量化时代个人交易者出路、强趋势股三层分类、追高vs低吸买点体系、主动意识与模式思维、滚动操作、时间周期有效性、大五人格×八字食神交易适配 | 2026-07-19 | 1 |
 | [[tech-game-architecture/cn-jp-architecture-diff\|中日建筑屋顶区分 — 游戏场景美术指南]] | 庑殿/歇山/悬山/硬山/卷棚/抱厦 vs 入母屋造/切妻造/千鸟破风/唐破风 — 中日屋顶核心差异 + 原神璃月以倭代唐案例解剖 | 2026-07-14 | 1 |
 | [[tech-commercial-space/README\|商业航天全产业链]] | 商业航天从工程→工业时代转型：四重拐点、六大子赛道（太空算力/卫星通信/可回收火箭/SSA/测控/太空光伏）、中美路径对比、SpaceX IPO 分析、投资框架 | 2026-07-19 | 1 |
+| [[tech-ielts-writing/README\|雅思写作导学课 — 考务/图表分类/机考纸笔/评分标准]] | Lexi学姐8小时写作课第1节：Task1/Task2考务与1:2计分、六类图表与动态/静态分类、机考vs纸笔对比、小作文五原则、TA/CC/LR/GRA四维评分标准逐段拆解 | 2026-08-19 | 1 |
 
 ## Sources (来源)
 
@@ -60,6 +61,7 @@ description: Content-oriented catalog of the knowledge wiki
 | [[raw/剪辑教学/番外：vlog剪辑技巧\|Vlog 剪辑技巧 8 招 — Bilibili 视频转录]] | 你好关键帧：新手向 Vlog 从流水账到高质感的 8 个中后期技巧 | 2026-01-20 |
 | [[raw/剪辑教学/番外：设备准备\|剪辑设备准备清单]] | 支架、麦克风、灯光设备的基础配置参考 | - |
 | `raw/剪辑教学/S1L1-S3L5`（13 课） | 剪辑系统课程三季：口播精剪、节奏蒙太奇、音效设计、调色、运动图形、追踪、多机位、时钟理论、Vlog | 2026-07 |
+| [[留学/雅思/写作/写作介绍.md\|写作介绍 — Lexi学姐雅思写作导学课]] | 8小时雅思写作全套课程第1节（Bilibili转录）：考务信息、六类图表分类、机考vs纸笔、小作文原则、四维评分标准 | 2026-08-19 |
 
 ## Projects (项目)
 
@@ -79,4 +81,4 @@ description: Content-oriented catalog of the knowledge wiki
 
 ---
 
-*Last updated: 2026-07-19 · [[log|See log for recent changes]]*
+*Last updated: 2026-08-19 · [[log|See log for recent changes]]*

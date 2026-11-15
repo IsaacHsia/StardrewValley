@@ -1,0 +1,22 @@
+{
+  "id": "conv-1787116647564-tocl68tpn",
+  "providerId": "claude",
+  "title": "Ingest IELTS writing source into Wiki",
+  "titleGenerationStatus": "success",
+  "createdAt": 1787116647569,
+  "updatedAt": 1787116701625,
+  "lastResponseAt": 1787116697868,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "3847d3bd-d0d0-45eb-8906-573f63b54dd0"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 5486,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 53248,
+    "contextWindow": 200000,
+    "contextTokens": 58734,
+    "percentage": 29
+  }
+}

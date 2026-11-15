@@ -1,0 +1,24 @@
+{
+  "id": "conv-1787116725762-l0zmlvpfl",
+  "providerId": "claude",
+  "title": "Ingest IELTS writing introduction into Wiki",
+  "titleGenerationStatus": "success",
+  "createdAt": 1787116725762,
+  "updatedAt": 1787116863595,
+  "lastResponseAt": 1787116863595,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "1cbfa0e1-a656-4f61-8c8c-b92b3460a1a8"
+  },
+  "currentNote": "留学/雅思/写作/写作介绍.md",
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 270,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 68736,
+    "contextWindow": 200000,
+    "contextTokens": 69006,
+    "percentage": 35,
+    "contextWindowIsAuthoritative": true
+  }
+}

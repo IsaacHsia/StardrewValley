@@ -233,3 +233,19 @@ description: Chronological append-only record of wiki activity
   - **性格适配**: 大五人格（神经质/尽责性/开放性/外向性/宜人性）× 八字食神 — "知天命，尽人事"，把个人命运放在时代洪流下
 - Updated `Wiki/index.md` with entries under Technical Patterns
 - Cross-linked: ← [[A股/上课笔记]]（6个原始素材）; → [[project-a-stock/2026-05-27-收盘]]（实战应用）; → [[project-a-stock/2026-05-28-收盘]]（实战应用）; → [[tech-ai-usage/README]]（量化时代AI工具使用）
+
+## [2026-08-19] ingest | 雅思写作导学课 — 考务、图表分类、机考纸笔与评分标准
+
+- Source: `留学/雅思/写作/写作介绍.md`（Bilibili · Lexi学姐教雅思 · 2025-05-07 · 视频转录）
+- Created new category `tech-ielts-writing/` for IELTS study knowledge
+- Created `Wiki/tech-ielts-writing/README.md` — 雅思写作导学课知识梳理（8小时写作系列第1节）
+- Key topics:
+  - **考务信息**: Task1（小作文，20min/150词，占1/3）vs Task2（大作文，40min/250词，占2/3）；时间1小时灵活分配；大作文权重极高（9+6→7，6+9→8）
+  - **图表分类**: 六类图表（折线/条形/饼状/表格/流程图/地图）；两种分类法——数据类vs非数据类、动态图（≥2时间点）vs静态图（0-1时间点）
+  - **机考vs纸笔**: 纸笔顶格空行/无字数统计/两次时间提示；机考实时字数/计时变红/复制粘贴/无自动纠错/3天出分；作者推荐写作单科机考
+  - **小作文五原则**: 挑宏观重点不平铺数据、简洁明了、可复制性自检、所见即所得不加观点、综述用overall不用in conclusion
+  - **四维评分标准**: TA（任务完成度5-9分特征，overview写整体特征非极值）、CC（行文推进/衔接/指代；on the other hand表转折非并列）、LR（灵活性=动词+句式同步替换非换生僻词）、GRA（7分熟练复杂结构，7vs8看同类错误是否重复）
+  - **数据锚点**: 2024大陆考生写作平均分5.5；四维评分相互关联（语法词汇5分拖累TA/CC）
+- Created new category `tech-ielts-writing/` for IELTS / study-abroad exam knowledge
+- Updated `Wiki/index.md` with entry under Technical Patterns + Sources
+- Cross-linked: ← 原始转录 [[留学/雅思/写作/写作介绍.md]]; → [[小作文笔记]]（系列后续课程，待摄取）; 系列其余课程将陆续补充至 `tech-ielts-writing/`

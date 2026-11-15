@@ -1,0 +1,23 @@
+{
+  "id": "conv-1787722458561-4yllcf3j0",
+  "providerId": "claude",
+  "title": "Save XHS IELTS reading test points to wiki",
+  "titleGenerationStatus": "success",
+  "createdAt": 1787722458565,
+  "updatedAt": 1787723293697,
+  "lastResponseAt": 1787723293697,
+  "sessionId": null,
+  "providerState": {
+    "providerSessionId": "948e3d0f-655b-4ec7-9452-b9e1568e6c1f"
+  },
+  "usage": {
+    "model": "deepseek-v4-flash",
+    "inputTokens": 1317,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 64384,
+    "contextWindow": 200000,
+    "contextTokens": 65701,
+    "percentage": 33,
+    "contextWindowIsAuthoritative": true
+  }
+}
